@@ -1,7 +1,7 @@
 ## Requirements
 
 - Ruby (2.7+ or 3.0+)
-- SQLite3 (or PostgreSQL/MySQL)
+- SQLite3 (PostgreSQL or MySQL)
 
 ```bash
 # For Debian / Ubuntu
@@ -17,3 +17,20 @@ apt-get install sqlite3 libsqlite3-dev
 | MySQL      | v8                 |
 | MISP       | v2.4               |
 | TheHive    | v3.x & v4.x        |
+
+## Databases
+
+Mihari uses SQLite3 or PostgreSQL/MySQL as a primary database.
+If you want to use PostgreSQL or MySQL, you should install an additional gem.
+
+### PostgreSQL
+
+```bash
+gem install pg
+```
+
+### MySQL 
+
+```
+gem install mysql2
+```
