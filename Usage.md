@@ -22,7 +22,6 @@ Mihari supports the following services by default.
 ```bash
 $ mihari
 Commands:
-  mihari alerts                               # Show the alerts on TheHive
   mihari binaryedge [QUERY]                   # BinaryEdge host search by a query
   mihari censys [QUERY]                       # Censys IPv4 search by a query
   mihari circl [DOMAIN|SHA1]                  # CIRCL passive DNS/SSL lookup by a domain or SHA1 certificate fingerprint
@@ -45,10 +44,13 @@ Commands:
   mihari shodan [QUERY]                       # Shodan host search by a query
   mihari spyse [QUERY]                        # Spyse search by a query
   mihari ssh_fingerprint [FINGERPRINT]        # Cross search with search engines by an SSH fingerprint (e.g. dc:14:de:8e:d7:c1:15:43:23:82:25:81:d2:59:e8:c0)
-  mihari status                               # Show the current configuration status
   mihari urlscan [QUERY]                      # urlscan search by a given query
   mihari virustotal [IP|DOMAIN]               # VirusTotal resolutions lookup by an ip or domain
+  mihari web                                  # Launch the web app
   mihari zoomeye [QUERY]                      # ZoomEye search by a query
+
+Options:
+  [--config=CONFIG]  # path to config file
 
 Options:
   [--config=CONFIG]  # path to config file
