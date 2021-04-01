@@ -98,33 +98,33 @@ There are 2 ways to use this command.
 First one is passing `--md5`, `--sha256` and `--mmh3` parameters.
 
 ```bash
-mihari http_hash --md5=881191f7736b5b8cfad5959ca99d2a51 --sha256=b064187ebdc51721708ad98cd89dacc346017cb0fb0457d530032d387f1ff20e --mmh3=-1467534799
+$ mihari http_hash --md5=881191f7736b5b8cfad5959ca99d2a51 --sha256=b064187ebdc51721708ad98cd89dacc346017cb0fb0457d530032d387f1ff20e --mmh3=-1467534799
 ```
 
 Another one is passing `--html` parameter. In this case, hashes of an HTML file are automatically calculated.
 
 ```bash
-wget http://example.com -O /tmp/index.html
-mihari http_hash --html /tmp/index.html
+$ wget http://example.com -O /tmp/index.html
+$ mihari http_hash --html /tmp/index.html
 ```
 
 ### Example usages
 
 ```bash
 # Censys lookup for PANDA C2
-mihari censys '("PANDA" AND "SMAdmin" AND "layui")' --title "PANDA C2"
+$ mihari censys '("PANDA" AND "SMAdmin" AND "layui")' --title "PANDA C2"
 
 # VirusTotal passive DNS lookup of a FAKESPY host
-mihari virustotal "jppost-hi.top" --title "FAKESPY passive DNS"
+$ mihari virustotal "jppost-hi.top" --title "FAKESPY passive DNS"
 
 # You can pass a "defanged" indicator as an input
-mihari virustotal "jppost-hi[.]top" --title "FAKESPY passive DNS"
+$ mihari virustotal "jppost-hi[.]top" --title "FAKESPY passive DNS"
 ```
 
 ### Import from JSON
 
 ```bash
-echo '{ "title": "test", "description": "test", "artifacts": ["1.1.1.1", "github.com", "2.2.2.2"] }' | mihari import_from_json
+$ echo '{ "title": "test", "description": "test", "artifacts": ["1.1.1.1", "github.com", "2.2.2.2"] }' | mihari import_from_json
 ```
 
 The input is a JSON data should have `title`, `description` and `artifacts` key. `tags` key is an optional parameter.
@@ -144,3 +144,17 @@ The input is a JSON data should have `title`, `description` and `artifacts` key.
 | description | A description of an alert                                                  | Required             |
 | artifacts   | An array of artifacts (supported data types: ip, domain, url, email, hash) | Required             |
 | tags        | An array of tags                                                           | Optional             |
+
+## Built-in web app
+
+Mihari has a built-in web app to check alerts & configuration.
+
+You can launch the app by the following command.
+
+```bash
+$ mihari web
+# This command will launch the app on http://localhost:9292/
+
+# Please set --port option if you want to change the port
+$ mihari web --port 8080
+```
