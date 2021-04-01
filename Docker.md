@@ -1,4 +1,4 @@
-## Using it with Docker
+## Using Mihari with Docker
 
 ```bash
 $ docker run --rm ninoseki/mihari
