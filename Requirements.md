@@ -22,7 +22,7 @@ apt-get install sqlite3 libsqlite3-dev
 
 Mihari uses SQLite3 or PostgreSQL/MySQL as a primary database.
 
-You should install an additional gem if you want to use PostgreSQL or MySQL,
+You should install an additional gem if you want to use PostgreSQL or MySQL.
 
 ### PostgreSQL
 
