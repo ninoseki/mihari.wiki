@@ -144,17 +144,3 @@ The input is a JSON data should have `title`, `description` and `artifacts` key.
 | description | A description of an alert                                                  | Required             |
 | artifacts   | An array of artifacts (supported data types: ip, domain, url, email, hash) | Required             |
 | tags        | An array of tags                                                           | Optional             |
-
-## Built-in web app
-
-Mihari has a built-in web app to check alerts & configuration.
-
-You can launch the app by the following command.
-
-```bash
-$ mihari web
-# This command will launch the app on http://localhost:9292/
-
-# Please set --port option if you want to change the port
-$ mihari web --port 8080
-```
