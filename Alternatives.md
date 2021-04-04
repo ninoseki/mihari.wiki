@@ -1,0 +1,2 @@
+- [InQuest/ThreatIngestor](https://github.com/InQuest/ThreatIngestor) - Extract and aggregate threat intelligence.
+- [thalesgroup-cert/Watcher](https://github.com/thalesgroup-cert/Watcher)
