@@ -32,6 +32,7 @@ Commands:
   mihari help [COMMAND]                       # Describe available commands or one specific command
   mihari http_hash                            # Cross search with search engines by a hash of an HTTP response (SHA256, MD5 and MurmurHash3)
   mihari import_from_json                     # Give a JSON input via STDIN
+  mihari init_config                          # Create a config file
   mihari onyphe [QUERY]                       # Onyphe datascan search by a query
   mihari otx [IP|DOMAIN]                      # OTX lookup by an IP or domain
   mihari passive_dns [IP|DOMAIN]              # Cross search with passive DNS services by an ip or domain
@@ -50,10 +51,10 @@ Commands:
   mihari zoomeye [QUERY]                      # ZoomEye search by a query
 
 Options:
-  [--config=CONFIG]  # path to config file
-
-Options:
-  [--config=CONFIG]  # path to config file
+  [--config=CONFIG]                                      # Path to the config file
+  [--ignore-old-artifacts], [--no-ignore-old-artifacts]  # Whether to ignore old artifacts from checking or not. Only affects with analyze commands.
+  [--ignore-threshold=N]                                 # Number of days to define whether an artifact is old or not. Only affects with analyze commands.
+                                                         # Default: 0
 
 ```
 
