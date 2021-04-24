@@ -24,8 +24,8 @@ Configuration can be done via environment variables or a YAML file.
 | THEHIVE_API_KEY        | TheHive API key                                                                                 |             |
 | URLSCAN_API_KEY        | urlscan.io API key                                                                              |             |
 | VIRUSTOTAL_API_KEY     | VirusTotal API key                                                                              |             |
-| ZOOMEYE_PASSWORD       | ZoomEye password                                                                                |             |
-| ZOOMEYE_USERNAMME      | ZoomEye username                                                                                |             |
+| ZOOMEYE_API_KEY        | ZoomEye API key                                                                                 |             |
+
 
 Also, you can use a YAML file for configuration instead of using environment variables,
 
